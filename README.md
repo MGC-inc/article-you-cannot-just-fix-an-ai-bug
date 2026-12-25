@@ -16,7 +16,7 @@ Claude Code か Codex に、こう頼んでください。
 |---|---|
 | [`guards/`](guards/) | AIを止めるガード |
 | [`data/line-crossed.csv`](data/line-crossed.csv) | 「ここから先はだめ」を踏み越えた割合 |
-| [`data/stopped-count.csv`](data/stopped-count.csv) | 同じ書きまちがいで止まったプログラムの数 |
+| [`data/stopped-count.csv`](data/stopped-count.csv) | 同じ書きまちがいで止まったプログラムの数（11月1日は約20個、11月24日は約60個） |
 | [`sources.md`](sources.md) | 記事に出てきた事実の出典 |
 
 ふだん使っているCLIの一式は [one-chat-kit](https://github.com/MGC-inc/one-chat-kit) にあります。MITライセンス。使ってみて分かったことがあれば、Issues に書いてもらえるとうれしいです。
